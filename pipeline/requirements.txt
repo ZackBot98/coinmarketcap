@@ -1,0 +1,5 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+aiohttp==3.11.13
+psutil==5.9.8
+pytz==2025.1
